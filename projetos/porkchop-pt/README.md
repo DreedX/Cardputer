@@ -1,4 +1,4 @@
-# Porkchop PT
+# M5Porkchop PT-BR
 
 Fork brasileiro do M5PORKCHOP com as falas do porquinho traduzidas para portugues brasileiro.
 
